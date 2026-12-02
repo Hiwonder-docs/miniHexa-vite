@@ -725,6 +725,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[122] || (_cache[122] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "529 / 93" },
       height: "93",
       width: "529",
       src: _imports_10,
@@ -884,6 +885,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[124] || (_cache[124] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "360 / 151" },
       height: "151",
       width: "360",
       src: _imports_13,
@@ -892,6 +894,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     _cache[125] || (_cache[125] = createBaseVNode("p", null, "(2) Based on the transformation matrix expressions:", -1)),
     _cache[126] || (_cache[126] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "436 / 82" },
       height: "82",
       width: "436",
       src: _imports_14,
@@ -900,6 +903,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     _cache[127] || (_cache[127] = createBaseVNode("p", null, "(3) Derive expressions from both sides of the equations:", -1)),
     _cache[128] || (_cache[128] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "719 / 292" },
       height: "292",
       width: "719",
       src: _imports_15,
@@ -980,6 +984,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[129] || (_cache[129] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "640 / 108" },
       height: "108",
       width: "640",
       src: _imports_16,
@@ -988,6 +993,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     _cache[130] || (_cache[130] = createBaseVNode("p", null, "(5) By further derivation of (1-3), we can solve Q1 in terms of px, py, and pz:", -1)),
     _cache[131] || (_cache[131] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "221 / 89" },
       height: "89",
       width: "221",
       src: _imports_17,
@@ -1206,6 +1212,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[132] || (_cache[132] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "446 / 146" },
       height: "146",
       width: "446",
       src: _imports_18,
@@ -1551,6 +1558,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[134] || (_cache[134] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "387 / 239" },
       height: "239",
       width: "387",
       src: _imports_19,
@@ -1559,6 +1567,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     _cache[135] || (_cache[135] = createBaseVNode("p", null, "(10) Further simplification of (1-6):", -1)),
     _cache[136] || (_cache[136] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "331 / 61" },
       height: "61",
       width: "331",
       src: _imports_20,
@@ -1645,6 +1654,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[137] || (_cache[137] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "496 / 95" },
       height: "95",
       width: "496",
       src: _imports_21,
@@ -1699,6 +1709,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
     ]),
     _cache[138] || (_cache[138] = createBaseVNode("img", {
       loading: "lazy",
+      style: { "aspect-ratio": "359 / 94" },
       height: "94",
       width: "359",
       src: _imports_22,
